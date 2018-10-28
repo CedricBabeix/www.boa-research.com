@@ -41,10 +41,16 @@ $primary-invert: $kaldi-red-invert
 
 @import "~bulma"
 
-.image-position-alternate:nth-child(odd)
-  float: right
-  background-color: red
+.image-position-alternate *
+  clear: both
 
-.image-position-alternate:nth-child(even)
-  float: left
-  background-color: blue
+.image-position-alternate *:nth-child(6n) img
+  margin-bottom: 1em
+
+.image-position-alternate *:nth-child(6n) img
+  float:right
+  margin-right: 20%
+
+.image-position-alternate *:nth-child(6n-3) img
+  float:left
+  margin-left: 20%
