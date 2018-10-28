@@ -47,6 +47,7 @@ const Navbar = () => (
             <Link className="navbar-item" to="/about">
               Numérotation
             </Link>
+            <hr class="navbar-divider" />
             <Link className="navbar-item" to="/about">
               BoA 4.2
             </Link>
