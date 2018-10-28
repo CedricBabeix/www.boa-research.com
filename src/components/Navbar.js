@@ -27,21 +27,21 @@ const Navbar = () => (
       <div id="navMenu" class="navbar-menu">
         <div className="navbar-start">
           <div className="navbar-item has-dropdown is-hoverable">
-            <Link className="navbar-item" to="/presentation">
+            <Link className="navbar-item" to="/boa">
               Logiciel BoA
             </Link>
             <div className="navbar-dropdown">
-              <Link className="navbar-item" to="/presentation">
+              <Link className="navbar-item" to="/boa">
                 Présentation
               </Link>
-              <Link className="navbar-item" to="/characteristics">
+              <Link className="navbar-item" to="/boa/characteristics">
                 Caractéristiques
               </Link>
-              <Link className="navbar-item" to="/compatibility">
+              <Link className="navbar-item" to="/boa/compatibility">
                 Compatibilité
               </Link>
               <hr class="navbar-divider" />
-              <Link className="navbar-item" to="/downloads">
+              <Link className="navbar-item" to="/boa/downloads">
                 Téléchargements
               </Link>
             </div>
@@ -83,14 +83,14 @@ const Navbar = () => (
               <Link className="navbar-item" to="/documentation">
                 Manuels
               </Link>
-              <Link className="navbar-item" to="/tutorials">
+              <Link className="navbar-item" to="/documentation/tutorials">
                 Tutoriels
               </Link> 
               <hr class="navbar-divider" />
-              <Link className="navbar-item" to="/images">
+              <Link className="navbar-item" to="/documentation/images">
                 Images
               </Link>
-              <Link className="navbar-item" to="/hatching">
+              <Link className="navbar-item" to="/documentation/hatching">
                 Hachures
               </Link>
             </div>
