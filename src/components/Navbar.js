@@ -100,7 +100,7 @@ const Navbar = () => (
           <Link className="navbar-item" to="/contact">
             Contact
           </Link>
-          <a className="navbar-item" href="http://forum.boa-research.fr/">
+          <a className="navbar-item" href="http://forum.boa-research.fr/" target="_blank">
             Forum
           </a>
           <Link className="navbar-item" to="/links">
