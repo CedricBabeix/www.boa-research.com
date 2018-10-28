@@ -58,19 +58,19 @@ const Navbar = () => (
                 Numérotation
               </Link>
               <hr class="navbar-divider" />
-              <Link className="navbar-item" to="/boa-4.2">
+              <Link className="navbar-item" to="/versions/boa-4.2">
                 BoA 4.2
               </Link>
-              <Link className="navbar-item" to="/4.2-4.3">
+              <Link className="navbar-item" to="/versions/4.2-4.3">
                 4.2 → 4.3
               </Link>
-              <Link className="navbar-item" to="/boa-4.3">
+              <Link className="navbar-item" to="/versions/boa-4.3">
                 BoA 4.3
               </Link>
-              <Link className="navbar-item" to="/boa-4.3-localized">
+              <Link className="navbar-item" to="/versions/boa-4.3-localized">
                 BoA 4.3 localisé
               </Link>
-              <Link className="navbar-item" to="/boa-4.4">
+              <Link className="navbar-item" to="/versions/boa-4.4">
                 BoA 4.4
               </Link>
             </div>
