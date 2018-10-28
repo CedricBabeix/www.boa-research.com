@@ -20,6 +20,23 @@ const Navbar = () => (
         <Link className="navbar-item" to="/products">
           Products
         </Link>
+        <div className="navbar-item has-dropdown">
+          <a className="navbar-link">
+            Docs
+          </a>
+
+          <div className="navbar-dropdown">
+            <Link className="navbar-item" to="/about">
+              About 1
+            </Link>
+            <Link className="navbar-item" to="/about">
+              About 2
+            </Link>
+            <Link className="navbar-item" to="/about">
+              About 3
+            </Link>
+          </div>
+        </div>
       </div>
       <div className="navbar-end">
         <a
