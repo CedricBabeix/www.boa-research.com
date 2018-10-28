@@ -104,8 +104,6 @@ const Navbar = () => (
         </div>
       </div>
     </div>
-  </nav>
-  <>
     <script type="text/javascript">
       (function() {
         var burger = document.querySelector('.burger');
@@ -116,7 +114,7 @@ const Navbar = () => (
         });
       })();
     </script>
-  </>
+  </nav>
 )
 
 export default Navbar
