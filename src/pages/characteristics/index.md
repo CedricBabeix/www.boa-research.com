@@ -6,6 +6,8 @@ title: Quelques fonctionnalités du logiciel BoA
 
 Selon sa complexité, un projet BoA peut être modélisé sur un ou plusieurs fichiers. Chaque fichier BoA contient indifféremment des objets 3D ou 2D ou un mixte d'objets 2D et 3D.
 
+![](/img/0001.jpg)
+
 ### Bibliothèque d'éléments 3D - 2D
 
 BoA permet de travailler avec des bibliothèques d'objets 3D ou 2D: éléments architecturaux, huisserie, forme d'ouverture, mobilier, symbole, etc.
