@@ -14,44 +14,87 @@ const Navbar = () => (
         </Link>
       </div>
       <div className="navbar-start">
-        <Link className="navbar-item" to="/about">
-          About
-        </Link>
-        <Link className="navbar-item" to="/products">
-          Products
-        </Link>
         <div className="navbar-item has-dropdown is-hoverable">
-          <a className="navbar-link">
-            Docs
-          </a>
+          <Link className="navbar-item" to="/about">
+            Logiciel BoA
+          </Link>
           <div className="navbar-dropdown">
             <Link className="navbar-item" to="/about">
-              About 1
+              Présentation
             </Link>
             <Link className="navbar-item" to="/about">
-              About 2
+              Caractéristiques
             </Link>
             <Link className="navbar-item" to="/about">
-              About 3
+              Compatibilité
             </Link>
+            <Link className="navbar-item" to="/about">
+              Tutoriels
+            </Link>
+            <Link className="navbar-item" to="/about">
+              Caractéristiques
+            </Link>
+          </div>
+        </div>
+        <Link className="navbar-item" to="/products">
+          Tarifs
+        </Link>
+        <div className="navbar-item has-dropdown is-hoverable">
+          <Link className="navbar-item" to="/about">
+            Versions
+          </Link>
+          <div className="navbar-dropdown">
+            <Link className="navbar-item" to="/about">
+              Numérotation
+            </Link>
+            <Link className="navbar-item" to="/about">
+              BoA 4.2
+            </Link>
+            <Link className="navbar-item" to="/about">
+              4.2 → 4.3
+            </Link>
+            <Link className="navbar-item" to="/about">
+              BoA 4.3
+            </Link>
+            <Link className="navbar-item" to="/about">
+              BoA 4.3 localisé
+            </Link>
+            <Link className="navbar-item" to="/about">
+              BoA 4.4
+            </Link>
+          </div>
+        </div>
+        <div className="navbar-item has-dropdown is-hoverable">
+          <Link className="navbar-item" to="/about">
+            Documentation
+          </Link>
+          <div className="navbar-dropdown">
+            <Link className="navbar-item" to="/about">
+              Manuels
+            </Link>
+            <Link className="navbar-item" to="/about">
+              Tutoriels
+            </Link> 
             <hr class="navbar-divider" />
             <Link className="navbar-item" to="/about">
-              About 4
+              Images
+            </Link>
+            <Link className="navbar-item" to="/about">
+              Hachures
             </Link>
           </div>
         </div>
       </div>
       <div className="navbar-end">
-        <a
-          className="navbar-item"
-          href="https://github.com/AustinGreen/gatsby-netlify-cms-boilerplate"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <span className="icon">
-            <img src={github} alt="Github" />
-          </span>
-        </a>
+        <Link className="navbar-item" to="/products">
+          Contact
+        </Link>
+        <Link className="navbar-item" to="/about">
+          Forum
+        </Link>
+        <Link className="navbar-item" to="/about">
+          Liens
+        </Link>
       </div>
     </div>
   </nav>
