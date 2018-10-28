@@ -40,6 +40,10 @@ const Navbar = () => (
               <Link className="navbar-item" to="/compatibility">
                 Compatibilité
               </Link>
+              <hr class="navbar-divider" />
+              <Link className="navbar-item" to="/downloads">
+                Téléchargements
+              </Link>
             </div>
           </div>
           <Link className="navbar-item" to="/pricing">
