@@ -6,7 +6,7 @@ import './all.sass'
 
 const TemplateWrapper = ({ children }) => (
   <div>
-    <Helmet title="Home | Gatsby + Netlify CMS" />
+    <Helmet title="Logiciel d'architecture BoA" />
     <Navbar />
     <div>{children}</div>
   </div>
