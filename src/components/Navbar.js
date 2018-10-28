@@ -96,7 +96,7 @@ const Navbar = () => (
           <Link className="navbar-item" to="/contact">
             Contact
           </Link>
-          <Link className="navbar-item" to="/products"> <!-- test, to be changed -->
+          <Link className="navbar-item" to="/products">
             Forum
           </Link>
           <Link className="navbar-item" to="/links">
