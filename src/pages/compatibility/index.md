@@ -1,6 +1,6 @@
 ---
 templateKey: about-page
-title: BoA - Logiciel de CAO 3D pour l’architecture
+title: Types de fichiers utilisables par BoA
 ---
 ### Les fichiers BoA
 
