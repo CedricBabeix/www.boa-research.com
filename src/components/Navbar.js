@@ -40,12 +40,6 @@ const Navbar = () => (
               <Link className="navbar-item" to="/about">
                 Compatibilité
               </Link>
-              <Link className="navbar-item" to="/about">
-                Tutoriels
-              </Link>
-              <Link className="navbar-item" to="/about">
-                Caractéristiques
-              </Link>
             </div>
           </div>
           <Link className="navbar-item" to="/products">
