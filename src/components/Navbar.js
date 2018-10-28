@@ -34,7 +34,7 @@ const Navbar = () => (
             <Link className="navbar-item" to="/about">
               About 3
             </Link>
-            <hr class="navbar-divider">
+            <hr class="navbar-divider" />
             <div class="navbar-item">
               Version 0.7.2
             </div>
