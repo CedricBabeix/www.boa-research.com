@@ -14,11 +14,11 @@ const Navbar = () => (
       </div>
       <div className="navbar-start">
         <div className="navbar-item has-dropdown is-hoverable">
-          <Link className="navbar-item" to="/about">
+          <Link className="navbar-item" to="/presentation">
             Logiciel BoA
           </Link>
           <div className="navbar-dropdown">
-            <Link className="navbar-item" to="/about">
+            <Link className="navbar-item" to="/presentation">
               Présentation
             </Link>
             <Link className="navbar-item" to="/about">
