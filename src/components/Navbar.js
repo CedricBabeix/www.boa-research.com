@@ -2,6 +2,13 @@ import React from 'react'
 import { Link } from 'gatsby'
 import logo from '../img/logo.svg'
 
+function toggleBurgerMenu() {
+  var burger = document.querySelector('.burger');
+  var nav = document.querySelector('#'+burger.dataset.target);
+  burger.classList.toggle('is-active');
+  nav.classList.toggle('is-active');
+}
+
 const Navbar = () => (
   <nav className="navbar">
     <div className="container">
@@ -11,7 +18,7 @@ const Navbar = () => (
             <img src={logo} alt="BoA" style={{ width: '88px' }} />
           </figure>
         </Link>
-        <span class="navbar-burger burger" data-target="navMenu">
+        <span class="navbar-burger burger" data-target="navMenu" onClick={toggleBurgerMenu}>
           <span></span>
           <span></span>
           <span></span>
@@ -104,16 +111,6 @@ const Navbar = () => (
         </div>
       </div>
     </div>
-    <script type="text/javascript">
-      (function() {
-        var burger = document.querySelector('.burger');
-        var nav = document.querySelector('#'+burger.dataset.target);
-        burger.addEventListener('click', function(){
-          burger.classList.toggle('is-active');
-          nav.classList.toggle('is-active');
-        });
-      })();
-    </script>
   </nav>
 )
 
