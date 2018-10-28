@@ -48,7 +48,7 @@ Pour les ventes hors taxe (acheteur situé hors de France), il faut indiquer le 
 
 * Cheque sur une banque en France, a l'odre de "Boa research SARL".
 * Par carte bancaire: nous contacter. Cartes acceptées: Eurocard, Mastercard, Visa.
-* Paypal: envoyer le paiement vers l'adresse BoA.France@free.fr
+* Paypal: envoyer le paiement vers l'adresse <boa.france@free.fr>
 
 ### Envoi
 
