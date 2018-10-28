@@ -2,8 +2,6 @@
 templateKey: about-page
 title: BoA 4.2
 ---
-### BoA 4.2
-
 BoA 4.2 est la précédente version du logiciel BoA.
 
 La version fonctionne sur les ordinateurs Macintosh à base de PPC et à base de MacIntel.
