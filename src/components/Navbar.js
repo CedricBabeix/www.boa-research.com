@@ -105,7 +105,7 @@ const Navbar = () => (
       </div>
     </div>
   </nav>
-  <div>
+  <React.Fragment>
     <script type="text/javascript">
       (function() {
         var burger = document.querySelector('.burger');
@@ -116,7 +116,7 @@ const Navbar = () => (
         });
       })();
     </script>
-  </div>
+  </React.Fragment>
 )
 
 export default Navbar
