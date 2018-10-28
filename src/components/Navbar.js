@@ -34,72 +34,72 @@ const Navbar = () => (
               <Link className="navbar-item" to="/presentation">
                 Présentation
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/characteristics">
                 Caractéristiques
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/compatibility">
                 Compatibilité
               </Link>
             </div>
           </div>
-          <Link className="navbar-item" to="/products">
+          <Link className="navbar-item" to="/pricing">
             Tarifs
           </Link>
           <div className="navbar-item has-dropdown is-hoverable">
-            <Link className="navbar-item" to="/about">
+            <Link className="navbar-item" to="/versions">
               Versions
             </Link>
             <div className="navbar-dropdown">
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/versions">
                 Numérotation
               </Link>
               <hr class="navbar-divider" />
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/boa-4.2">
                 BoA 4.2
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/4.2-4.3">
                 4.2 → 4.3
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/boa-4.3">
                 BoA 4.3
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/boa-4.3-localized">
                 BoA 4.3 localisé
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/boa-4.4">
                 BoA 4.4
               </Link>
             </div>
           </div>
           <div className="navbar-item has-dropdown is-hoverable">
-            <Link className="navbar-item" to="/about">
+            <Link className="navbar-item" to="/documentation">
               Documentation
             </Link>
             <div className="navbar-dropdown">
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/documentation">
                 Manuels
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/tutorials">
                 Tutoriels
               </Link> 
               <hr class="navbar-divider" />
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/images">
                 Images
               </Link>
-              <Link className="navbar-item" to="/about">
+              <Link className="navbar-item" to="/hatching">
                 Hachures
               </Link>
             </div>
           </div>
         </div>
         <div className="navbar-end">
-          <Link className="navbar-item" to="/products">
+          <Link className="navbar-item" to="/contact">
             Contact
           </Link>
-          <Link className="navbar-item" to="/about">
+          <Link className="navbar-item" to="/products"> <!-- test, to be changed -->
             Forum
           </Link>
-          <Link className="navbar-item" to="/about">
+          <Link className="navbar-item" to="/links">
             Liens
           </Link>
         </div>
