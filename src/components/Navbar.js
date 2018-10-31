@@ -10,7 +10,7 @@ function toggleBurgerMenu() {
 }
 
 const Navbar = () => (
-  <nav className="navbar">
+  <nav className="navbar is-success">
     <div className="container">
       <div className="navbar-brand">
         <Link to="/" className="navbar-item">
