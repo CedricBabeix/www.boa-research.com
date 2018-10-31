@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import logo from '../img/logoBoAtitre.svg'
+import logo from '../img/logoBoA.svg'
 
 const Footer = () => (
     <footer class="footer">
@@ -9,7 +9,7 @@ const Footer = () => (
                 <p>
                     <Link to="/">
                         <figure className="image">
-                            <img src={logo} alt="BoA" style={{ width: '88px' }} />
+                            <img src={logo} alt="BoA" style={{ width: '100px' }} />
                         </figure>
                     </Link>
                 </p>
