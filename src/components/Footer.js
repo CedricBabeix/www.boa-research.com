@@ -9,7 +9,7 @@ const Footer = () => (
                 <p>
                     <Link to="/">
                         <figure className="image">
-                            <img src={logo} alt="BoA" style={{ width: '100px' }} />
+                            <img src={logo} alt="BoA" style={{ width: '50px' }} />
                         </figure>
                     </Link>
                 </p>
@@ -47,7 +47,7 @@ const Footer = () => (
                     &nbsp;|&nbsp;
                     <Link to="/links">Liens</Link>
                 </p>
-                <p>BoA Research SARL &copy; 2018</p>
+                <p class="is-size-7 has-text-grey-light">BoA Research SARL &copy; 2018</p>
             </div>
         </div>
   </footer>
