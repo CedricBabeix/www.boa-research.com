@@ -15,7 +15,7 @@ export default class IndexPage extends React.Component {
             <div className="content">
               <div className="section">
                 <h1 className="has-text-weight-bold is-size-2">Latest Stories</h1>
-              <div className="section">
+              </div>
             </div>
             {posts
               .map(({ node: post }) => (
