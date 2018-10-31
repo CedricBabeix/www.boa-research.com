@@ -47,7 +47,7 @@ const Footer = () => (
                     &nbsp;|&nbsp;
                     <Link to="/links">Liens</Link>
                 </p>
-                <p class="is-size-7 has-text-grey-light">BoA Research SARL &copy; 2018</p>
+                <p class="is-size-7 has-text-grey-lighter">BoA Research SARL &copy; 2018</p>
             </div>
         </div>
   </footer>
