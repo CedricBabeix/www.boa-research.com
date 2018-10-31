@@ -16,14 +16,14 @@ const Footer = () => (
                 <div class="columns is-mobile">
                     <div class="column">
                         <p><Link to="/boa">Logiciel BoA</Link></p>
-                        <hr class="grey-hr"/>
+                        <hr/>
                         <p><Link to="/boa/characteristics">Caractéristiques</Link></p>
                         <p><Link to="/boa/compatibility">Compatibilité</Link></p>
                         <p><Link to="/boa/downloads">Téléchargements</Link></p>
                     </div>
                     <div class="column">
                         <p><Link to="/versions">Versions</Link></p>
-                        <hr class="grey-hr"/>
+                        <hr/>
                         <p><Link to="/versions/boa-4.2">BoA 4.2</Link></p>
                         <p><Link to="/versions/4.2-4.3">4.2 → 4.3</Link></p>
                         <p><Link to="/versions/boa-4.3">BoA 4.3</Link></p>
@@ -32,7 +32,7 @@ const Footer = () => (
                     </div>
                     <div class="column">
                         <p><Link to="/documentation">Documentation</Link></p>
-                        <hr class="grey-hr"/>
+                        <hr/>
                         <p><Link to="/documentation/tutorials">Tutoriels</Link></p>
                         <p><Link to="/documentation/images">Images</Link></p>
                         <p><Link to="/documentation/hatching">Hachures</Link></p>
