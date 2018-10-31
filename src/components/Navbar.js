@@ -10,7 +10,7 @@ function toggleBurgerMenu() {
 }
 
 const Navbar = () => (
-  <nav className="navbar is-fixed-top">
+  <nav className="navbar is-light is-fixed-top">
     <div className="container">
       <div className="navbar-brand">
         <Link to="/" className="navbar-item">
