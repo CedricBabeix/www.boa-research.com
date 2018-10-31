@@ -1,10 +1,18 @@
 import React from 'react'
 import { Link } from 'gatsby'
+import logo from '../img/logoBoAtitre.svg'
 
 const Footer = () => (
     <footer class="footer">
         <div class="columns has-text-centered">
             <div class="column is-half is-offset-one-quarter">
+                <p>
+                    <Link to="/">
+                        <figure className="image">
+                            <img src={logo} alt="BoA" style={{ width: '88px' }} />
+                        </figure>
+                    </Link>
+                </p>
                 <div class="columns is-mobile">
                     <div class="column">
                         <p><Link to="/boa">Logiciel BoA</Link></p>
@@ -39,6 +47,7 @@ const Footer = () => (
                     &nbsp;|&nbsp;
                     <Link to="/links">Liens</Link>
                 </p>
+                <p>BoA Research SARL &copy; 2018</p>
             </div>
         </div>
   </footer>
