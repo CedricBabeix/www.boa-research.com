@@ -1,6 +1,6 @@
 import React from 'react'
 import { Link } from 'gatsby'
-import logo from '../img/logoBoA.svg'
+import logo from '../img/logoBoAtitre.svg'
 
 function toggleBurgerMenu() {
   var burger = document.querySelector('.burger');
