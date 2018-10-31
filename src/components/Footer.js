@@ -40,11 +40,11 @@ const Footer = () => (
                 </div>
                 <p>
                     <Link to="/pricing">Tarifs</Link>
-                    &nbsp;<span class="grey-hr">|</span>&nbsp;
+                    &nbsp;<span class="grey-pipe">|</span>&nbsp;
                     <Link to="/contact">Contact</Link>
-                    &nbsp;<span class="grey-hr">|</span>&nbsp;
+                    &nbsp;<span class="grey-pipe">|</span>&nbsp;
                     <a href="http://forum.boa-research.fr/" target="_blank">Forum</a>
-                    &nbsp;<span class="grey-hr">|</span>&nbsp;
+                    &nbsp;<span class="grey-pipe">|</span>&nbsp;
                     <Link to="/links">Liens</Link>
                 </p>
                 <p>BoA Research SARL &copy; 2018</p>
