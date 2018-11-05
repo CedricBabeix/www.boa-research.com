@@ -16,6 +16,6 @@ Par ailleurs BoA 4.3 pour Macintel peut être téléchargé en version localisé
 
 | Version complète | Version démo sans DXF/DWG |
 | ---------------- | ------------------------- |
-| [Français](http://boa-research.fr/downloads/BoA4-3/BoA28042013/boa_i_nd-FR.zip "Version complète en français") | [Français](http://boa-research.fr/downloads/BoA4-3/BoA28042013/BoA_DEMO_Light_i-FR.zip "Version démo en français") |
-| [Anglais](http://boa-research.fr/downloads/BoA4-3/BoA28042013/boa_i_nd-EN.zip "Version complète en anglais") | [Anglais](http://boa-research.fr/downloads/BoA4-3/BoA28042013/BoA_DEMO_Light_i-EN.zip "Version démo en anglais") |
-| [Espagnol](http://boa-research.fr/downloads/BoA4-3/BoA28042013/boa_i_nd-ES.zip "Version complète en espagnol") | [Espagnol](http://boa-research.fr/downloads/BoA4-3/BoA28042013/BoA_DEMO_Light_i-ES.zip "Version démo en espagnol") |
+| [Français](/boa/releases/boa-4.3/20130428/boa_i_nd-FR.zip "Version complète en français") | [Français](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-FR.zip "Version démo en français") |
+| [Anglais](/boa/releases/boa-4.3/20130428/boa_i_nd-EN.zip "Version complète en anglais") | [Anglais](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-EN.zip "Version démo en anglais") |
+| [Espagnol](/boa/releases/boa-4.3/20130428/boa_i_nd-ES.zip "Version complète en espagnol") | [Espagnol](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-ES.zip "Version démo en espagnol") |

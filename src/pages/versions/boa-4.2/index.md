@@ -12,7 +12,7 @@ La dernière mise à jour de cette version est en ligne.
 
 | Versions complètes | Versions démo |
 | ------------------ | ------------- |
-| [Version complète pour MacIntel et PPC](http://boa-research.fr/downloads/BoA27022012/boa_uni_nd.zip "Version complète pour MacIntel et PPC") | [Version démo pour MacIntel et PPC](http://boa-research.fr/downloads/BoA27022012/boa_DEMO.zip "Version démo pour MacIntel et PPC") |
-| | [Version démo sans DXF/DWG](http://boa-research.fr/downloads/BoA27022012/boa_DEMO_light.zip "Version démo sans DXF/DWG") |
-| [Version complète pour MacIntel](http://boa-research.fr/downloads/BoA27022012/boa_i_nd.zip "Version complète pour MacIntel") | [Version démo sans DXF/DWG pour MacIntel](http://boa-research.fr/downloads/BoA27022012/boa_DEMO_light_i.zip "Version démo sans DXF/DWG pour MacIntel") |
-| [Version complète pour PPC](http://boa-research.fr/downloads/BoA27022012/boa_ppc_nd.zip "Version complète pour PPC") | [Version démo sans DXF/DWG pour PPC](http://boa-research.fr/downloads/BoA27022012/boa_DEMO_light_ppc.zip "Version démo sans DXF/DWG pour PPC") |
+| [Version complète pour MacIntel et PPC](/boa/releases/boa-4.2/20120227/boa_uni_nd.zip "Version complète pour MacIntel et PPC") | [Version démo pour MacIntel et PPC](/boa/releases/boa-4.2/20120227/boa_DEMO.zip "Version démo pour MacIntel et PPC") |
+| | [Version démo sans DXF/DWG](/boa/releases/boa-4.2/20120227/boa_DEMO_light.zip "Version démo sans DXF/DWG") |
+| [Version complète pour MacIntel](/boa/releases/boa-4.2/20120227/boa_i_nd.zip "Version complète pour MacIntel") | [Version démo sans DXF/DWG pour MacIntel](/boa/releases/boa-4.2/20120227/boa_DEMO_light_i.zip "Version démo sans DXF/DWG pour MacIntel") |
+| [Version complète pour PPC](/boa/releases/boa-4.2/20120227/boa_ppc_nd.zip "Version complète pour PPC") | [Version démo sans DXF/DWG pour PPC](/boa/releases/boa-4.2/20120227/boa_DEMO_light_ppc.zip "Version démo sans DXF/DWG pour PPC") |
