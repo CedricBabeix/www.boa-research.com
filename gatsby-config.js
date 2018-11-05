@@ -25,6 +25,7 @@ module.exports = {
       resolve: 'gatsby-transformer-remark',
       options: {
         plugins: [],
+        excerpt_separator: '<!-- excerpt -->',
       },
     },
     {
