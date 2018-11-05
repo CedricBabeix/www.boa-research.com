@@ -1,6 +1,6 @@
 ---
 templateKey: blog-post
-title: Site web : page BoA 4.3
+title: Site web - page BoA 4.3
 date: 2012-03-03T08:00:00.000Z
 description: 
 tags:
