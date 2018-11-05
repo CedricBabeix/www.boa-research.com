@@ -14,7 +14,7 @@ export default class IndexPage extends React.Component {
           <div className="container">
             <div className="content">
               <div className="section">
-                <h1 className="has-text-weight-bold is-size-2">Latest Stories</h1>
+                <h1 className="has-text-weight-bold is-size-2">Dernières nouvelles</h1>
               </div>
             </div>
             {posts
