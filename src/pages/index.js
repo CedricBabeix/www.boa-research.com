@@ -10,7 +10,7 @@ export default class IndexPage extends React.Component {
 
     return (
       <Layout>
-        <section className="section hero is-primary is-bold">
+        <section className="hero is-primary is-bold">
           <div className="hero-body">
             <div className="container">
               <h1 className="title">
@@ -25,9 +25,7 @@ export default class IndexPage extends React.Component {
         <section className="section">
           <div className="container">
             <div className="content">
-              <div className="section">
-                <h1 className="has-text-weight-bold is-size-2">Dernières nouvelles</h1>
-              </div>
+              <h1 className="has-text-weight-bold is-size-2">Dernières nouvelles</h1>
             </div>
             {posts
               .map(({ node: post }) => (
