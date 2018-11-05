@@ -10,13 +10,13 @@ export default class IndexPage extends React.Component {
 
     return (
       <Layout>
-        <section class="hero is-primary is-bold">
-          <div class="hero-body">
-            <div class="container">
-              <h1 class="title">
+        <section className="section hero is-primary is-bold">
+          <div className="hero-body">
+            <div className="container">
+              <h1 className="title">
                 Primary title
               </h1>
-              <h2 class="subtitle">
+              <h2 className="subtitle">
                 Primary subtitle
               </h2>
             </div>
