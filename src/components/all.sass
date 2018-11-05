@@ -39,13 +39,16 @@ $primary-invert: $boa-green-invert
 .margin-top-0
   margin-top: 0 !important
 
-$green: #boa-green
+$green: $boa-green
 $link: $green
 
 @import "~bulma"
 
 p
   color: #4a4a4a
+
+a.navbar-item:hover
+  color: $green !important
 
 .image-position-alternate *
   clear: both
