@@ -14,11 +14,14 @@ export default class IndexPage extends React.Component {
           <div className="hero-body">
             <div className="container">
               <h1 className="title">
-                Primary title
+                Bienvenue sur le site web du logiciel BoA
               </h1>
               <h2 className="subtitle">
-                Primary subtitle
+                BoA, logiciel 3D-2D pour l'architecture
               </h2>
+              <p>
+                La version BoA 4.4 est maintenant disponible, vous pouvez la télécharger <a href="/boa/downloads">ici</a>
+              </p>
             </div>
           </div>
         </section>
