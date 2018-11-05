@@ -16,7 +16,7 @@ const TemplateWrapper = ({ children }) => (
         ]}
     />
     <Navbar />
-    <div>{children}</div>
+    <div class="navbar-margin">{children}</div>
     <Footer />
   </div>
 )
