@@ -29,6 +29,13 @@ module.exports = {
       },
     },
     {
+      resolve: 'gatsby-plugin-i18n',
+        options: {        
+          langKeyDefault: 'fr',
+          useLangKeyLayout: false
+        }
+    },
+    {
       resolve: 'gatsby-plugin-netlify-cms',
       options: {
         modulePath: `${__dirname}/src/cms/cms.js`,

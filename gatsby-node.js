@@ -1,6 +1,7 @@
 const _ = require('lodash')
 const path = require('path')
 const { createFilePath } = require('gatsby-source-filesystem')
+const locales = require('./src/constants/locales')
 
 exports.createPages = ({ actions, graphql }) => {
   const { createPage } = actions
@@ -32,8 +33,10 @@ exports.createPages = ({ actions, graphql }) => {
 
     posts.forEach(edge => {
       const id = edge.node.id
+      const defaultPath = edge.node.fields.slug
+      const localizedPath = locales[lang].default ? defaultPath : locales[lang].path + defaultPath
       createPage({
-        path: edge.node.fields.slug,
+        path: localizedPath,
         tags: edge.node.frontmatter.tags,
         component: path.resolve(
           `src/templates/${String(edge.node.frontmatter.templateKey)}.js`
@@ -41,6 +44,7 @@ exports.createPages = ({ actions, graphql }) => {
         // additional data can be passed via context
         context: {
           id,
+          locale: lang
         },
       })
     })
