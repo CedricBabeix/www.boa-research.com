@@ -33,4 +33,4 @@ Les futures versions de BoA
 
 Chaque version du logiciel BoA reçoit un numéro de version commerciale et un numéro de version de production. Pour connaître ces deux numéros de version on peut consulter l’item “À propos de BoA” du menu “BoA” (OS X) ou du menu “Pomme” (OS 9). Le numéro de version de production est plus précis. Il est composé de l’année et du jour de l’année où la version a été compilée.
 
-![À propos de BoA](/img/about.jpg)
+![À propos de BoA](/boa/img/versions/about.jpg)
