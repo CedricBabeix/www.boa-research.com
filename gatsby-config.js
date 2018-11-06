@@ -1,6 +1,9 @@
+const languages = require('./src/data/languages');
+
 module.exports = {
   siteMetadata: {
-    title: 'Gatsby + Netlify CMS Starter',
+    title: 'BoA',
+    languages
   },
   plugins: [
     'gatsby-plugin-react-helmet',
@@ -27,6 +30,30 @@ module.exports = {
         plugins: [],
         excerpt_separator: '<!-- excerpt -->',
       },
+    },
+    {
+      resolve: 'gatsby-plugin-i18n',
+      options: {
+        langKeyDefault: 'fr',
+        useLangKeyLayout: false,
+        markdownRemark: {
+          postPage: 'src/templates/blog-post.js',
+          query: `
+          {
+            allMarkdownRemark {
+              edges {
+                node {
+                  fields {
+                    slug,
+                    langKey
+                  }
+                }
+              }
+            }
+          }
+          `
+        }
+      }
     },
     {
       resolve: 'gatsby-plugin-netlify-cms',
