@@ -42,7 +42,7 @@ const TemplateWrapper = ({ children, data }) => {
         >
             <div>
                 <Helmet
-                    title="Logiciel d'architecture BoA"
+                    title={i18nMessages[langKey].title}
                     link={[
                     { rel: 'shortcut icon', type: 'image/svg', href: `${logo}` }
                     ]}

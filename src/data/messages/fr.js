@@ -1,4 +1,5 @@
 module.exports = {
+  'title': 'Logiciel d\'architecture BoA',
   'navBoaSoftware': 'Logiciel BoA',
   'navPresentation': 'Présentation',
   'navCharacteristics': 'Caractéristiques',
