@@ -34,25 +34,9 @@ module.exports = {
     {
       resolve: 'gatsby-plugin-i18n',
       options: {
+        langKeyForNull: 'any',
         langKeyDefault: 'fr',
-        useLangKeyLayout: false,
-        markdownRemark: {
-          postPage: 'src/templates/blog-post.js',
-          query: `
-          {
-            allMarkdownRemark {
-              edges {
-                node {
-                  fields {
-                    slug,
-                    langKey
-                  }
-                }
-              }
-            }
-          }
-          `
-        }
+        useLangKeyLayout: true
       }
     },
     {
