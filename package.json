@@ -7,6 +7,7 @@
     "type": "git",
     "url": "git://github.com/CedricBabeix/boa-research-com.git"
   },
+  "private": true,
   "dependencies": {
     "bulma": "^0.7.0",
     "gatsby": "^2.0.0",
