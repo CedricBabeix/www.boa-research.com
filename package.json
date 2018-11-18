@@ -3,6 +3,10 @@
   "description": "BoA website : https://www.boa-research.com",
   "version": "1.0.0",
   "author": "Cédric Babeix",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/CedricBabeix/boa-research-com.git"
+  },
   "dependencies": {
     "bulma": "^0.7.0",
     "gatsby": "^2.0.0",
