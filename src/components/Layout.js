@@ -12,8 +12,6 @@ import logo from '../img/logoBoA.svg'
 
 import { addLocaleData } from 'react-intl';
 
-import { withPrefix } from 'gatsby-link';
-
 import messages_fr from '../data/messages/fr';
 import fr from 'react-intl/locale-data/fr';
 import 'intl/locale-data/jsonp/fr';
@@ -36,13 +34,6 @@ const TemplateWrapper = ({ children, data }) => {
     const langKey = getCurrentLangKey(langs, defaultLangKey, url);
     const homeLink = `/${langKey}/`;
     const langsMenu = getLangs(langs, langKey, getUrlForLang(homeLink, url));
-
-    const homeUrl = withPrefix(`/${langKey}/`);
-
-    console.log('langKey : ' + langKey);
-    console.log('homeLink : ' + homeLink);
-    console.log('url : ' + url);
-    console.log('homeUrl : ' + homeUrl);
 
     return (
         <IntlProvider
