@@ -10,7 +10,7 @@ La version fonctionne sur les ordinateurs Macintosh de type MacIntel.
 
 Une mise à jour de BoA 4.3 est en ligne (14/02/2012).
 
-### Liens de téléchargement:
+### Liens de téléchargement :
 
 | Version complète | Version démo sans DXF/DWG |
 | ---------------- | ------------------------- |
