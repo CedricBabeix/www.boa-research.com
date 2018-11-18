@@ -1,36 +1,35 @@
 ---
 templateKey: about-page
-title: Numérotation des versions du logiciel BoA
+title: Numbering of the differents versions of BoA
 ---
-
 ### BoA 1.XXX
 
-Première version du logiciel BoA, fonctionnant sur les Macintosh équipés de processeurs de la famille 68000
+First version of BoA, running under 68000 based Macintosh.
 
 ### BoA 2.XXX
 
-Version du logiciel BoA fonctionnant sur les Macintosh équipés de processeurs de la famille PowerPC. Les différentes versions de cette famille tournent sous Mac OS 9 en mode natif. La dernière version de cette famille à pour dénomination commerciale BoA 2.4.6
+BoA software version running under PowerPC based Macintosh. All versions of this family run under natively under Mac OS 9. BoA 2.4.6 is the latest version of this family.
 
 ### BoA 3.XXX
 
-Il s’agit de la précédente version du logiciel BoA. Les versions de cette famille sont utilisables sur les Macintosh équipés de PowerPC (G3, G4, G5). Ces versions fonctionnent en OS 9 natif, en OS 9 classic et en OS X.
+This is the previous version of BoA. Versions of this family are used on Power PC based Macintosh (G3, G4, G5). These versions work natively under OS 9, OS 9 classic and OS X.
 
 ### BoA 4.XXX
 
-Il s’agit de la version actuelle du logiciel BoA. Les versions de cette famille sont utilisables sur les Macintosh équipés de processeur Intel. Ces versions fonctionnent en OS X.
+This is the current version of BoA. Versions of this family are used on Intel based Macintosh. These versions work in OS X.
 
-Version courante : [BoA 4.2](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Télécharger BoA version 4.2")
+Current version : [BoA 4.2](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Download BoA version 4.2")
 
-Version en cours de test : [BoA 4.3](/boa/releases/boa-4.3/20110623/BoA_DEMO.zip "Télécharger BoA version 4.3")
+Next version (actually in test) : [BoA 4.3](/boa/releases/boa-4.3/20110623/BoA_DEMO.zip "Download BoA version 4.3")
 
-Version en cours de développement : BoA 4.4
+Version under development : BoA 4.4
 
 ### BoA 5.XXX
 
-Les futures versions de BoA
+Next versions of BoA
 
-### Trouver le numéro de version
+### How to find the version number
 
-Chaque version du logiciel BoA reçoit un numéro de version commerciale et un numéro de version de production. Pour connaître ces deux numéros de version on peut consulter l’item “À propos de BoA” du menu “BoA” (OS X) ou du menu “Pomme” (OS 9). Le numéro de version de production est plus précis. Il est composé de l’année et du jour de l’année où la version a été compilée.
+Each release of BoA receives a commercial version number and a production version number. These two version numbers are written on a dialog box which appears when the item "About BoA" is called. This item is located in the menu BoA menu (under OS X) or the Apple menu (under OS 9). The production version is more accurate. It consists of the year and day of the year when the version was compiled.
 
-![À propos de BoA](/boa/img/versions/about.jpg)
+![About BoA](/boa/img/versions/about.jpg)

@@ -1,21 +1,21 @@
 ---
 templateKey: about-page
-title: BoA 4.3 localisé
+title: BoA 4.3 localized
 ---
-### BoA 4.3, mise à jour du 28/04/2013
+### BoA 4.3, update of 28/04/2013
 
-BoA 4.3 est la version courante du logiciel BoA.
+BoA 4.3 is the current version of the BoA CAD software.
 
-Cette version fonctionne sur les ordinateurs Macintosh de type MacIntel.
+This version runs on the MacIntel computers (Macintosh with Intel processor inside).
 
-BoA 4.3 peut être téléchargé en version complète à cette page : [BoA 4.3](/versions/boa-4.3 "Télécharger BoA version 4.3")
+You can download the full version of BoA 4.3 at this page : [BoA 4.3](/en/versions/boa-4.3 "Download BoA version 4.3")
 
-Par ailleurs BoA 4.3 pour Macintel peut être téléchargé en version localisée (Français, Anglais, Espagnol) :
+In addition BoA 4.3 for Macintel is available in localized version (French, English, spanish).
 
-### Liens de téléchargement :
+### Download links :
 
-| Version complète | Version démo sans DXF/DWG |
+| Full version | Demo version without DXF/DWG |
 | ---------------- | ------------------------- |
-| [Français](/boa/releases/boa-4.3/20130428/boa_i_nd-FR.zip "Version complète en français") | [Français](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-FR.zip "Version démo en français") |
-| [Anglais](/boa/releases/boa-4.3/20130428/boa_i_nd-EN.zip "Version complète en anglais") | [Anglais](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-EN.zip "Version démo en anglais") |
-| [Espagnol](/boa/releases/boa-4.3/20130428/boa_i_nd-ES.zip "Version complète en espagnol") | [Espagnol](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-ES.zip "Version démo en espagnol") |
+| [French](/boa/releases/boa-4.3/20130428/boa_i_nd-FR.zip "Full version in french") | [French](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-FR.zip "Demo version in french") |
+| [English](/boa/releases/boa-4.3/20130428/boa_i_nd-EN.zip "Full version in english") | [English](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-EN.zip "Demo version in english") |
+| [Spanish](/boa/releases/boa-4.3/20130428/boa_i_nd-ES.zip "Full version in spanish") | [Spanish](/boa/releases/boa-4.3/20130428/BoA_DEMO_Light_i-ES.zip "Demo version in spanish") |

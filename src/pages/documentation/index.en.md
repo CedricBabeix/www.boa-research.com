@@ -2,11 +2,11 @@
 templateKey: about-page
 title: Documentation
 ---
-### Manuels
+### Manuals
 
-Les manuels sont au format PDF.
+The manuals are in PDF format.
 
-| Manuels |
+| Manuals |
 | ------- | ------- | ------- |
-| [Méthodologie](/boa/doc/Methodologie.pdf "Manuel : méthodologie") | [Menus](/boa/doc/Menu.pdf "Manuel : menus") | [Outils](/boa/doc/Outils.pdf "Manuel : outils") |    
-| [Palettes](/boa/doc/Palettes.pdf "Manuel : palettes") | [Préférences](/boa/doc/Pref.pdf "Manuel : préférences") | [Utilités](/boa/doc/Utilites.pdf "Manuel : utilités") |
+| [Methodology](/boa/doc/Methodologie.pdf "Manual : methodology") | [Menus](/boa/doc/Menu.pdf "Manual : menus") | [Tools](/boa/doc/Outils.pdf "Manual : Tools") |    
+| [Palettes](/boa/doc/Palettes.pdf "Manual : palettes") | [Preferences](/boa/doc/Pref.pdf "Manual : preferences") | [Utilities](/boa/doc/Utilites.pdf "Manual : utilities") |

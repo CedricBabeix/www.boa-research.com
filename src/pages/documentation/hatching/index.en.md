@@ -1,28 +1,28 @@
 ---
 templateKey: about-page
-title: Styles de hachures
+title: Hatching styles
 ---
-Le logiciel BoA permet de définir différents types de hachures.
-La définition de ces types de hachures se fait à partir du menu de la palette hachure :
+Different kind of hatching styles can be defined and used in the BoA software.
+The definition of these hatching styles is available in the menu of the hatching palette :
 
-![Palette hachures](/boa/img/hatching/PaletteHachure.jpg)
+![Hatching palette](/boa/img/hatching/PaletteHachure.jpg)
 
-Ou bien dans le gestionnaire de hachure :
+Or in the hatching manager :
 
-![Gestionaire de hachure](/boa/img/hatching/GestionaireHachure.jpg)
+![Hatching manager](/boa/img/hatching/GestionaireHachure.jpg)
 
-Cette page web inclut un ensemble de types de hachures complémentaires.
-Le fichier BoA qui contient ces hachures est téléchargeable [ici](/boa/hatching/Line.boa.zip "Hachures lignes").
-L'aspect de ces hachures apparaît ci-dessous :
+This web page include a set of complementary hatching styles.
+A BoA file containing these hatching styles can be downloaded [here](/boa/hatching/Line.boa.zip "Hatching lines").
+The appearance of these hatching styles is shown below :
 
-![Hachures 1](/boa/img/hatching/hachures1.jpg)
+![Hatching 1](/boa/img/hatching/hachures1.jpg)
 
-Un autre fichier de styles de hachures est téléchargeable [ici](/boa/hatching/X.boa.zip "Hachures croix").
-Aspect des styles correspondants :
+An other hatching styles file can be downloaded [here](/boa/hatching/X.boa.zip "Hatching cross").
+Appearance of the corresponding styles :
 
-![Hachures 2](/boa/img/hatching/hachures2.jpg)
+![Hatching 2](/boa/img/hatching/hachures2.jpg)
 
-Un troisième fichier de styles de hachures est téléchargeable [ici](/boa/hatching/Mur.boa.zip "Hachures mur").
-Aspect des styles correspondants :
+A third hatching styles file can be downloaded [here](/boa/hatching/Mur.boa.zip "Hatching wall").
+Appearance of the corresponding styles :
 
-![Hachures 3](/boa/img/hatching/hachures3.jpg)
+![Hatching 3](/boa/img/hatching/hachures3.jpg)

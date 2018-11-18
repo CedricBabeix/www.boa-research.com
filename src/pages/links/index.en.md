@@ -1,6 +1,6 @@
 ---
 templateKey: about-page
-title: Liens externes
+title: External links
 ---
 
 | | | |

@@ -1,38 +1,40 @@
 ---
 templateKey: about-page
-title: Téléchargements
+title: Downloads
 ---
 
-### Version actuelle - BoA 4.4 (05/04/2018)
+### Current version - BoA 4.4 (05/04/2018)
 
-Version en cours
+Actual version
 
-| Version démo | Version complète |
-| ------------ | ---------------- |
-| [Version démo light](/boa/releases/boa-4.4/20180405/BoA_DEMO_Light.zip "Version démo light") | [Version intel](/boa/releases/boa-4.4/20180405/Boa_i_nd.zip "Version intel") |
-| [Version démo](/boa/releases/boa-4.4/20180405/BoA_DEMO.zip "Version démo") | |
+| Demo versions | Full version |
+| ------------- | ------------ |
+| [Demo light version](/boa/releases/boa-4.4/20180405/BoA_DEMO_Light.zip "Demo light version") | [Intel version](/boa/releases/boa-4.4/20180405/Boa_i_nd.zip "Intel version") |
+| [Demo version](/boa/releases/boa-4.4/20180405/BoA_DEMO.zip "Demo version") | |
 
-### Version précédente - BoA 4.4 (23/03/2017)
+### Previous version - BoA 4.4 (23/03/2017)
 
-| Version démo | Version complète |
-| ------------ | ---------------- |
-| [Version démo light](/boa/releases/boa-4.4/20170323/BoA_DEMO_Light.zip "Version démo light") | [Version intel](/boa/releases/boa-4.4/20170323/Boa_i_nd.zip "Version intel") |
-| [Version démo](/boa/releases/boa-4.4/20170323/BoA_DEMO.zip "Version démo") | |
+| Demo versions | Full version |
+| ------------- | ------------ |
+| [Demo light version](/boa/releases/boa-4.4/20170323/BoA_DEMO_Light.zip "Demo light version") | [Intel version](/boa/releases/boa-4.4/20170323/Boa_i_nd.zip "Intel version") |
+| [Demo version](/boa/releases/boa-4.4/20170323/BoA_DEMO.zip "Demo version") | |
 
-### Version précédente - BoA 4.3 (09/09/2015)
+### Last version - BoA 4.3 (09/09/2015)
 
-| Version démo | Version complète |
-| ------------ | ---------------- |
-| [Version démo light intel](/boa/releases/boa-4.3/20150909/BoA_DEMO_Light_i.zip "Version démo light intel") | [Version intel](/boa/releases/boa-4.3/20150909/Boa_i_nd.zip "Version intel") |
-| [Version démo light ppc](/boa/releases/boa-4.3/20150909/BoA_DEMO_Light_ppc.zip "Version démo light ppc") | |
+Previous version
 
-### Versions Mac OS X / Mac OS 9
+| Demo versions | Full version |
+| ------------- | ------------ |
+| [Intel demo light version](/boa/releases/boa-4.3/20150909/BoA_DEMO_Light_i.zip "Intel demo light version") | [Intel version](/boa/releases/boa-4.3/20150909/Boa_i_nd.zip "Intel version") |
+| [Ppc demo light version](/boa/releases/boa-4.3/20150909/BoA_DEMO_Light_ppc.zip "Ppc demo light version") | |
 
-Les versions démos sont totalement identiques aux versions complètes mais sans possibilité de sauvegarde.
+### Versions Mac OS X / Mac OS 9    
 
-| Version démo | Version complète |
-| ------------ | ---------------- |
-| [Version démo light intel (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_i.zip "Version démo light intel (4.3)") | [Version intel (4.3)](/boa/releases/boa-4.3/20130214/Boa_i_nd.zip "Version intel (4.3)") |
-| [Version démo light ppc (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_ppc.zip "Version démo light ppc (4.3)") | [Version ppc (4.2)](/boa/releases/boa-4.2/20110722/BoA_ppc_nd.zip "Version ppc (4.2)") |
-| [Version démo light universelle (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO_light.zip "Version démo light universelle (4.2)") | [Version universelle (4.2)](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Version universelle (4.2)") |
-| [Version démo complète (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO.zip "Version démo complète (4.2)") | |
+Demo versions are identical to the full versions except for the saving functions.
+
+| Demo versions | Full version |
+| ------------- | ------------ |
+| [Intel demo light version (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_i.zip "Intel demo light version (4.3)") | [Intel version (4.3)](/boa/releases/boa-4.3/20130214/Boa_i_nd.zip "Intel version (4.3)") |
+| [Ppc demo light version (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_ppc.zip "Ppc demo light version (4.3)") | [Version ppc (4.2)](/boa/releases/boa-4.2/20110722/BoA_ppc_nd.zip "Version ppc (4.2)") |
+| [Universal demo light version (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO_light.zip "Universal demo light version (4.2)") | [Universal version (4.2)](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Universal version (4.2)") |
+| [Full demo version (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO.zip "Full demo version (4.2)") | |

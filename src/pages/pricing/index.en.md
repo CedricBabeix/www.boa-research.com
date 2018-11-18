@@ -1,67 +1,70 @@
 ---
 templateKey: about-page
-title: Tarifs
+title: Pricing
 ---
-### Logiciel BoA :
+### BoA software
 
-* 1ère licence : 1600 € HT
-* 2ème licence : 1300 € HT
-* 3ème et suivantes : 1100 € HT
+* First licence : 1600 €
+* Second licence : 1300 €
+* Third and following licences : 1100 €
 
-Tarifs hors taxes (TVA 20 % en France)
+Prices without taxes (VAT 20 % in France)
 
-### Version étudiante
+### Educational version
 
-* Version étudiante : 400 € HT
+* Educational version : 400 €
 
-Afin d'obtenir le prix étudiant, il faut nous fournir une pièce justificative (copie carte étudiant, certificat de scolarité, etc). Le justificatif peut etre envoyé par courrier postal ou une copie peut etre envoyée par e-mail.
+To get the educational price, you need to provide a supporting document (copy of student card, copy of a school certificate, etc.). The document can be sent by postal mail or by email.
 
-### Mises à jour
+Prices without taxes (VAT 19,60 % in France)
 
-* A partir de BoA 4.0 : gratuit
-* A partir de BoA 3.0 : 600 € HT
-* A partir des versions de BoA plus anciennes : 800 € HT
+### Updates
 
-Afin d'obtenir le prix de mise à jour, il faut nous fournir une copie de la facture d'achat ainsi que le numéro de série de votre ancienne version de BOA.
-Ces informations peuvent etre envoyées par courrier postal ou par e-mail.
+* From BoA 4.x : free
+* From BoA 3.x : 600 €
+* From earlier versions of BoA : 800 €
+
+To get the update price instead of the full price, you need to provide a copy of the invoice and the serial number of your old licence of BoA. These informations can be sent by postal mail or by email.
 
 ### Dongles
 
-En cas de perte ou de détérioration de la clef de protection, un dongle de remplacement peut etre obtenu avec les tarifs ci dessous:
+In case of loss or damage to the dongle, it can be replaced at the prices below :
 
-* Dongle déterioré et renvoyé : 100 €
-* Dongle non renvoyé mais une preuve de la détérioration du dongle est renvoyée (copie du dépot de plainte en cas de vol, copie d'un certificat de l'assurance en cas de sinistre, etc.) : 200 €
-* Remplacement du dongle sans justificatif: 300 €
+* Dongle deteriorated and returned : 100 €
+* Dongle not returned but evidence of the deterioration of the dongle is returned (copy of complaint for robbery, copy of a certificate of insurance in case of disaster, etc..) : 200 €
+* Replacing the dongle without justification : 300 €
 
 ### Taxes
 
-Pour une vente en France, la facture inclus un montant de TVA 20 % en sus du prix HT.
-Les ventes dans d'autres pays se font aux prix hors taxes.
+For a sale in France, the invoice include a VAT amount of 20% above the price net of tax.
 
-A partir du premier janvier 2014, les taux de TVA en France ont été modifiés. Le taux de TVA qui s'applique sur le logiciel BoA est de 20%.
+Sales in other countries are duty free.
 
-Pour les ventes hors taxe (acheteur situé hors de France), il faut indiquer le numéro de TVA lors de la commande.
+Since the first january 2014, VAT rates in France have been modified.
+The VAT rate which applies to the BoA software is now 20%.
 
-### Modalités de paiment
+For the sales net of tax (purchaser located out of France), it is necessary to indicate the VAT number of VAT at the command.
 
-3 modes de paiement possible :
+### Terms of payment
 
-* Cheque sur une banque en France, a l'odre de "Boa research SARL".
-* Par carte bancaire: nous contacter. Cartes acceptées: Eurocard, Mastercard, Visa.
-* Paypal: envoyer le paiement vers l'adresse <boa.france@free.fr>
+There are three possible ways of payment :
 
-### Envoi
+* Check on a bank in France, at the order of "BoA Research SARL".
+* By credit card: contact us. Cards accepted: Eurocard, Mastercard, Visa.
+* Paypal: send payment to the address <boa.france@free.fr>
 
-L'envoi se fait par lettre recomandée avec accusé de réception.
+### Shipping
 
-### Information: tarifs des précédentes versions de BoA
+The shipping is done by registered letter.
 
-Tarifs hors taxes pour une première license:
+### Information: prices of the previous versions of BoA
+
+Prices without taxes for a first licence:
 
 * BoA 1.xxx: 1300€
 * BoA 2.xxx: 1400€
 * BoA 3.xxx: 1500€
 * BoA 4.xxx: 1600€
 
-Ces versions ne sont plus en vente. Seule la dernière version est en vente.
-Pour obtenir une ancienne version (par exemple pour un ordinateur ancien), nous contacter.
+These versions are no longer in sale. Only the lastest version can be sold.
+To get an older version (for an old computer for instance), please contact us.

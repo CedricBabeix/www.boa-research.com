@@ -8,7 +8,7 @@ BoA 4.3 est la version courante du logiciel BoA.
 
 Cette version fonctionne sur les ordinateurs Macintosh de type MacIntel.
 
-BoA 4.3 peut être téléchargé en version complète à cette page : [BoA 4.3](/versions/boa-4.3 "Télécharger BoA version 4.3")
+BoA 4.3 peut être téléchargé en version complète à cette page : [BoA 4.3](/fr/versions/boa-4.3 "Télécharger BoA version 4.3")
 
 Par ailleurs BoA 4.3 pour Macintel peut être téléchargé en version localisée (Français, Anglais, Espagnol) :
 

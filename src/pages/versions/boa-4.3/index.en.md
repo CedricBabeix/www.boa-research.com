@@ -2,17 +2,17 @@
 templateKey: about-page
 title: BoA 4.3
 ---
-### BoA 4.3, mise à jour du 14/02/2013
+### BoA 4.3, update of 14/02/2013
 
-BoA 4.3 est la version courante du logiciel BoA.
+BoA 4.3 is the current version of the BoA CAD software.
 
-La version fonctionne sur les ordinateurs Macintosh de type MacIntel.
+This version runs on the MacIntel computers (Macintosh with Intel processor inside).
 
-Une mise à jour de BoA 4.3 est en ligne (14/02/2012).
+An update of BoA 4.3 is online (14/02/2012).
 
-### Liens de téléchargement:
+### Download links :
 
-| Version complète | Version démo sans DXF/DWG |
-| ---------------- | ------------------------- |
-| [Version complète pour MacIntel](/boa/releases/boa-4.3/20130214/boa_i_nd.zip "Version complète pour MacIntel") | [Version démo pour MacIntel](/boa/releases/boa-4.3/20130214/boa_DEMO_light_i.zip "Version démo pour MacIntel") |
-| | [Version démo pour PPC](/boa/releases/boa-4.3/20130214/boa_DEMO_light_ppc.zip "Version démo pour PPC") |
+| Full version | Demo version without DXF/DWG |
+| ------------ | ---------------------------- |
+| [Full version for MacIntel](/boa/releases/boa-4.3/20130214/boa_i_nd.zip "Full version for MacIntel") | [Demo version for MacIntel](/boa/releases/boa-4.3/20130214/boa_DEMO_light_i.zip "Demo version for MacIntel") |
+| | [Demo version for PPC](/boa/releases/boa-4.3/20130214/boa_DEMO_light_ppc.zip "Demo version for PPC") |

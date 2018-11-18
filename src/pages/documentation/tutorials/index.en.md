@@ -1,9 +1,9 @@
 ---
 templateKey: about-page
-title: Tutoriels
+title: Tutorials
 ---
-### Tutoriels
+### Tutorials
 
-Comment construire un escalier : [fichier PDF](/boa/tutorials/escalier.pdf "Comment construire un escalier PDF") / [fichier BoA](/boa/tutorials/escalier.zip "Comment construire un escalier BoA")
+How to build a staircase : [PDF file](/boa/tutorials/escalier.pdf "How to build a staircase PDF") / [BoA file](/boa/tutorials/escalier.zip "How to build a staircase BoA")
 
-Fichiers de fonctionnement utilisés par le logiciel BoA : [fichier PDF](/boa/tutorials/FichierBoA.pdf "Fichiers de fonctionnement utilisés par le logiciel BoA")
+Utility files used by the BoA software : [PDF file](/boa/tutorials/FichierBoA.pdf "Utility files used by the BoA software")

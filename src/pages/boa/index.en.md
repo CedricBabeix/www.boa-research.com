@@ -1,23 +1,23 @@
 ---
 templateKey: about-page
-title: BoA - Logiciel de CAO 3D pour l’architecture
+title: BOA - 3D architectural CAD software
 ---
-### La CAO en 3D-2D intégré
+### 3D-2D integrated CAD sofware
 
-BoA est un logiciel qui permet de réaliser la conception d'un bâtiment en 3D volumique. A partir de la maquette 3D du bâtiment, des vues 2D sont automatiquement calculées: plans, coupes, sections, façades, perspectives coniques ou isométriques. Les vues 2D sont assemblées et mises en page pour former un permis de construire ou tout autre document imprimé.
+BoA is an architectural CAD software that allows the design of a building in volumetric 3D. From the 3D model building, 2D views are automatically calculated: plans, cuts, sections, facades, conical or isometric views. 2D views are assembled in a layout sheet to form a building licence or some other printed document.
 
-### Les utilisateurs
+### Users
 
-Le logiciel BoA est destiné aux architectes et aux professionnels du bâtiment (Constructeurs, aménageurs d'intérieurs, cuisinistes, décorateurs, géomètres, urbanistes, etc.)
+BoA software is dedicated to architects and building professionals (builders, interior designers, kitchen designers, decorators, land surveyors, town planners, etc.).
 
-### Logiciel sous Mac OS X
+### Software running under Mac OS X
 
-BoA fonctionne sur Macintosh. La dernière version du logiciel, BoA 4.3 , fonctionne sous OS X sur les Mac équipés de puces Intel. BoA existe en version française et version anglaise.
+BoA is available on Macintosh. The latest version, BoA 4.3, runs under OS X on the Macs using Intel chips. BoA exists in French and English version.
 
-### Modéliser et concevoir en 3D
+### Modeling and designing in 3D
 
-Le travail de conception d'un bâtiment avec BoA se fait sur une maquette 3D. Un fichier 3D peut indifféremment contenir des éléments 3D, 2D ou un mixte 3D-2D. Les éléments 2D peuvent être placés n'importe où dans l'espace 3D. La maquette d'un bâtiment peut être construite sur un fichier ou bien être répartie sur plusieurs fichiers partiels. Une bibliothèque personnalisable d'objets 2D et 3D permet de simplifier la conception des parties répétitives d'un projet.
+Designing a building in BoA is done by working on a 3D model. A 3D file can either contain 3D, 2D or a mix of 2D-3D elements. 2D elements can be located anywhere in 3D space. The building model can be constructed on a single file or be splited into partial files. A library of customizable 2D and 3D objects can simplify the design of repetitive parts of a project.
 
-### Compatibilité
+### Compatibility
 
-BoA peut lire ou écrire de nombreux formats de fichier, les principaux étant: BoA, DXF, DWG, Architrion, Texte, PDF, JPG, PICT, VRML. Par ailleurs les formats de fichier qui ne sont pas pris en compte directement par BoA (tableur, traitement de texte, graphique, etc.) peuvent être convertis en PDF puis utilisés dans un fichier BoA.
+BoA can read or write many different file formats, the main ones are: BoA, DXF, DWG, Architrion, text, PDF, JPG, PICT, VRML. Furthermore the file formats that are not recognized directly by BoA (spreadsheet, word processing, graphics, etc..) can be converted into PDF file and then used in a BoA file.
