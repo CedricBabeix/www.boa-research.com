@@ -1,6 +1,8 @@
 import React from 'react'
 import { Link } from 'gatsby'
 import logo from '../img/logoBoA.svg'
+import { FormattedMessage } from 'react-intl';
+
 
 const Footer = (props) => (
     <footer className="footer">
@@ -13,37 +15,37 @@ const Footer = (props) => (
                 </p>
                 <div className="columns is-mobile">
                     <div className="column">
-                        <p><Link to={props.locale + '/boa'}>Logiciel BoA</Link></p>
+                        <p><Link to={props.locale + '/boa'}><FormattedMessage id="navBoaSoftware" /></Link></p>
                         <hr/>
-                        <p><Link to={props.locale + '/boa/characteristics'}>Caractéristiques</Link></p>
-                        <p><Link to={props.locale + '/boa/compatibility'}>Compatibilité</Link></p>
-                        <p><Link to={props.locale + '/boa/downloads'}>Téléchargements</Link></p>
+                        <p><Link to={props.locale + '/boa/characteristics'}><FormattedMessage id="navCharacteristics" /></Link></p>
+                        <p><Link to={props.locale + '/boa/compatibility'}><FormattedMessage id="navCompatibility" /></Link></p>
+                        <p><Link to={props.locale + '/boa/downloads'}><FormattedMessage id="navDownloads" /></Link></p>
                     </div>
                     <div className="column">
-                        <p><Link to={props.locale + '/versions'}>Versions</Link></p>
+                        <p><Link to={props.locale + '/versions'}><FormattedMessage id="navVersions" /></Link></p>
                         <hr/>
-                        <p><Link to={props.locale + '/versions/boa-4_2'}>BoA 4.2</Link></p>
-                        <p><Link to={props.locale + '/versions/4_2-4_3'}>4.2 → 4.3</Link></p>
-                        <p><Link to={props.locale + '/versions/boa-4_3'}>BoA 4.3</Link></p>
-                        <p><Link to={props.locale + '/versions/boa-4_3-localized'}>BoA 4.3 localisé</Link></p>
-                        <p><Link to={props.locale + '/versions/boa-4_4'}>BoA 4.4</Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_2'}><FormattedMessage id="navBoA-4_2" /></Link></p>
+                        <p><Link to={props.locale + '/versions/4_2-4_3'}><FormattedMessage id="nav4_2-4_3" /></Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_3'}><FormattedMessage id="navBoA-4_3" /></Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_3-localized'}><FormattedMessage id="navBoA-4_3Localized" /></Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_4'}><FormattedMessage id="navBoA-4_4" /></Link></p>
                     </div>
                     <div className="column">
-                        <p><Link to={props.locale + '/documentation'}>Documentation</Link></p>
+                        <p><Link to={props.locale + '/documentation'}><FormattedMessage id="navDocumentation" /></Link></p>
                         <hr/>
-                        <p><Link to={props.locale + '/documentation/tutorials'}>Tutoriels</Link></p>
-                        <p><Link to={props.locale + '/documentation/images'}>Images</Link></p>
-                        <p><Link to={props.locale + '/documentation/hatching'}>Hachures</Link></p>
+                        <p><Link to={props.locale + '/documentation/tutorials'}><FormattedMessage id="navTutorials" /></Link></p>
+                        <p><Link to={props.locale + '/documentation/images'}><FormattedMessage id="navImages" /></Link></p>
+                        <p><Link to={props.locale + '/documentation/hatching'}><FormattedMessage id="navHatching" /></Link></p>
                     </div>
                 </div>
                 <p>
-                    <Link to={props.locale + '/pricing'}>Tarifs</Link>
+                    <Link to={props.locale + '/pricing'}><FormattedMessage id="navPricing" /></Link>
                     &nbsp;<span className="grey-pipe">|</span>&nbsp;
-                    <Link to={props.locale + '/contact'}>Contact</Link>
+                    <Link to={props.locale + '/contact'}><FormattedMessage id="navContact" /></Link>
                     &nbsp;<span className="grey-pipe">|</span>&nbsp;
-                    <a href="http://forum.boa-research.fr/" target="_blank" rel="noopener noreferrer">Forum</a>
+                    <a href="http://forum.boa-research.fr/" target="_blank" rel="noopener noreferrer"><FormattedMessage id="navForum" /></a>
                     &nbsp;<span className="grey-pipe">|</span>&nbsp;
-                    <Link to={props.locale + '/links'}>Liens</Link>
+                    <Link to={props.locale + '/links'}><FormattedMessage id="navLinks" /></Link>
                 </p>
                 <p>BoA Research SARL &copy; 2018</p>
             </div>

@@ -2,6 +2,7 @@ import React from 'react'
 import { Link } from 'gatsby'
 import SelectLanguage from './SelectLanguage'
 import logo from '../img/logoBoAtitre.svg'
+import { FormattedMessage } from 'react-intl';
 
 function toggleBurgerMenu() {
   var burger = document.querySelector('.burger');
@@ -29,83 +30,83 @@ const Navbar = (props) => (
         <div className="navbar-start">
           <div className="navbar-item has-dropdown is-hoverable">
             <Link className="navbar-item" to={props.locale + '/boa'}>
-              Logiciel BoA
+              <FormattedMessage id="navBoaSoftware" />
             </Link>
             <div className="navbar-dropdown">
               <Link className="navbar-item" to={props.locale + '/boa'}>
-                Présentation
+                <FormattedMessage id="navPresentation" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/boa/characteristics'}>
-                Caractéristiques
+                <FormattedMessage id="navCharacteristics" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/boa/compatibility'}>
-                Compatibilité
+                <FormattedMessage id="navCompatibility" />
               </Link>
               <hr className="navbar-divider" />
               <Link className="navbar-item" to={props.locale + '/boa/downloads'}>
-                Téléchargements
+                <FormattedMessage id="navDownloads" />
               </Link>
             </div>
           </div>
           <Link className="navbar-item" to={props.locale + '/pricing'}>
-            Tarifs
+            <FormattedMessage id="navPricing" />
           </Link>
           <div className="navbar-item has-dropdown is-hoverable">
             <Link className="navbar-item" to={props.locale + '/versions'}>
-              Versions
+              <FormattedMessage id="navVersions" />
             </Link>
             <div className="navbar-dropdown">
               <Link className="navbar-item" to={props.locale + '/versions'}>
-                Numérotation
+                <FormattedMessage id="navNumbering" />
               </Link>
               <hr className="navbar-divider" />
               <Link className="navbar-item" to={props.locale + '/versions/boa-4_2'}>
-                BoA 4.2
+                <FormattedMessage id="navBoA-4_2" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/versions/4_2-4_3'}>
-                4.2 → 4.3
+                <FormattedMessage id="nav4_2-4_3" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/versions/boa-4_3'}>
-                BoA 4.3
+                <FormattedMessage id="navBoA-4_3" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/versions/boa-4_3-localized'}>
-                BoA 4.3 localisé
+                <FormattedMessage id="navBoA-4_3Localized" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/versions/boa-4_4'}>
-                BoA 4.4
+                <FormattedMessage id="navBoA-4_4" />
               </Link>
             </div>
           </div>
           <div className="navbar-item has-dropdown is-hoverable">
             <Link className="navbar-item" to={props.locale + '/documentation'}>
-              Documentation
+              <FormattedMessage id="navDocumentation" />
             </Link>
             <div className="navbar-dropdown">
               <Link className="navbar-item" to={props.locale + '/documentation'}>
-                Manuels
+                <FormattedMessage id="navManuals" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/documentation/tutorials'}>
-                Tutoriels
+                <FormattedMessage id="navTutorials" />
               </Link> 
               <hr className="navbar-divider" />
               <Link className="navbar-item" to={props.locale + '/documentation/images'}>
-                Images
+                <FormattedMessage id="navImages" />
               </Link>
               <Link className="navbar-item" to={props.locale + '/documentation/hatching'}>
-                Hachures
+                <FormattedMessage id="navHatching" />
               </Link>
             </div>
           </div>
         </div>
         <div className="navbar-end">
           <Link className="navbar-item" to={props.locale + '/contact'}>
-            Contact
+            <FormattedMessage id="navContact" />
           </Link>
           <a className="navbar-item" href="http://forum.boa-research.fr/" target="_blank" rel="noopener noreferrer">
-            Forum
+            <FormattedMessage id="navForum" />
           </a>
           <Link className="navbar-item" to={props.locale + '/links'}>
-            Liens
+            <FormattedMessage id="navLinks" />
           </Link>
           <SelectLanguage langs={props.langs} />
         </div>
