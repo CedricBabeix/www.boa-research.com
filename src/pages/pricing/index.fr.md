@@ -2,7 +2,7 @@
 templateKey: about-page
 title: Tarifs
 ---
-### Logiciel BoA :
+### Logiciel BoA
 
 * 1ère licence : 1600 € HT
 * 2ème licence : 1300 € HT
