@@ -2,7 +2,7 @@
   "name": "boa-research-com",
   "description": "BoA website : https://www.boa-research.com",
   "version": "1.0.0",
-  "author": "Austin Green",
+  "author": "Cédric Babeix",
   "dependencies": {
     "bulma": "^0.7.0",
     "gatsby": "^2.0.0",
