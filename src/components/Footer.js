@@ -22,11 +22,11 @@ const Footer = (props) => (
                     <div className="column">
                         <p><Link to={props.locale + '/versions'}>Versions</Link></p>
                         <hr/>
-                        <p><Link to={props.locale + '/versions/boa-4.2'}>BoA 4.2</Link></p>
-                        <p><Link to={props.locale + '/versions/4.2-4.3'}>4.2 → 4.3</Link></p>
-                        <p><Link to={props.locale + '/versions/boa-4.3'}>BoA 4.3</Link></p>
-                        <p><Link to={props.locale + '/versions/boa-4.3-localized'}>BoA 4.3 localisé</Link></p>
-                        <p><Link to={props.locale + '/versions/boa-4.4'}>BoA 4.4</Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_2'}>BoA 4.2</Link></p>
+                        <p><Link to={props.locale + '/versions/4_2-4_3'}>4.2 → 4.3</Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_3'}>BoA 4.3</Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_3-localized'}>BoA 4.3 localisé</Link></p>
+                        <p><Link to={props.locale + '/versions/boa-4_4'}>BoA 4.4</Link></p>
                     </div>
                     <div className="column">
                         <p><Link to={props.locale + '/documentation'}>Documentation</Link></p>

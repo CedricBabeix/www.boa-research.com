@@ -59,19 +59,19 @@ const Navbar = (props) => (
                 Numérotation
               </Link>
               <hr className="navbar-divider" />
-              <Link className="navbar-item" to={props.locale + '/versions/boa-4.2'}>
+              <Link className="navbar-item" to={props.locale + '/versions/boa-4_2'}>
                 BoA 4.2
               </Link>
-              <Link className="navbar-item" to={props.locale + '/versions/4.2-4.3'}>
+              <Link className="navbar-item" to={props.locale + '/versions/4_2-4_3'}>
                 4.2 → 4.3
               </Link>
-              <Link className="navbar-item" to={props.locale + '/versions/boa-4.3'}>
+              <Link className="navbar-item" to={props.locale + '/versions/boa-4_3'}>
                 BoA 4.3
               </Link>
-              <Link className="navbar-item" to={props.locale + '/versions/boa-4.3-localized'}>
+              <Link className="navbar-item" to={props.locale + '/versions/boa-4_3-localized'}>
                 BoA 4.3 localisé
               </Link>
-              <Link className="navbar-item" to={props.locale + '/versions/boa-4.4'}>
+              <Link className="navbar-item" to={props.locale + '/versions/boa-4_4'}>
                 BoA 4.4
               </Link>
             </div>

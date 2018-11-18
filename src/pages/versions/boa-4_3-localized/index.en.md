@@ -8,7 +8,7 @@ BoA 4.3 is the current version of the BoA CAD software.
 
 This version runs on the MacIntel computers (Macintosh with Intel processor inside).
 
-You can download the full version of BoA 4.3 at this page : [BoA 4.3](/en/versions/boa-4.3 "Download BoA version 4.3")
+You can download the full version of BoA 4.3 at this page : [BoA 4.3](/en/versions/boa-4_3 "Download BoA version 4.3")
 
 In addition BoA 4.3 for Macintel is available in localized version (French, English, spanish).
 
