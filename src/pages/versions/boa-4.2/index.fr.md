@@ -8,7 +8,7 @@ La version fonctionne sur les ordinateurs Macintosh à base de PPC et à base de
 
 La dernière mise à jour de cette version est en ligne.
 
-### Liens de téléchargement:
+### Liens de téléchargement :
 
 | Versions complètes | Versions démo |
 | ------------------ | ------------- |
