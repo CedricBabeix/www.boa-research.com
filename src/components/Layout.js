@@ -8,6 +8,8 @@ import Footer from '../components/Footer'
 import './all.sass'
 import { StaticQuery, graphql } from "gatsby"
 
+import { Location } from '@reach/router'
+
 import logo from '../img/logoBoA.svg'
 
 import { addLocaleData } from 'react-intl';
@@ -28,30 +30,59 @@ const i18nMessages = {
     'en': messages_en
 };
 
-const TemplateWrapper = ({ children, data }) => {
-    const url = window.location.pathname;
+function getLangKey(location, data) {
+    const url = location.pathname;
+    const { langs, defaultLangKey } = data.site.siteMetadata.languages;
+    const langKey = getCurrentLangKey(langs, defaultLangKey, url);
+
+    return langKey;
+}
+
+function getLangsMenu(location, data) {
+    const url = location.pathname;
     const { langs, defaultLangKey } = data.site.siteMetadata.languages;
     const langKey = getCurrentLangKey(langs, defaultLangKey, url);
     const homeLink = `/${langKey}/`;
     const langsMenu = getLangs(langs, langKey, getUrlForLang(homeLink, url));
 
+    return langsMenu;
+}
+
+const TemplateWrapper = ({ children, data }) => {
+    //console.log('location');
+    //console.log(location);
+
+    /*
+    const url = window.location.pathname;
+    const { langs, defaultLangKey } = data.site.siteMetadata.languages;
+    const langKey = getCurrentLangKey(langs, defaultLangKey, url);
+    const homeLink = `/${langKey}/`;
+    const langsMenu = getLangs(langs, langKey, getUrlForLang(homeLink, url));
+    */
+
     return (
-        <IntlProvider
-            locale={langKey}
-            messages={i18nMessages[langKey]}
-        >
-            <div>
-                <Helmet
-                    title={i18nMessages[langKey].title}
-                    link={[
-                    { rel: 'shortcut icon', type: 'image/svg', href: `${logo}` }
-                    ]}
-                />
-                <Navbar langs={langsMenu} locale={langKey}/>
-                <div className="navbar-margin">{children}</div>
-                <Footer locale={langKey} />
-            </div>
-        </IntlProvider>
+        <Location>
+            {({ location }) => {
+                return (
+                    <IntlProvider
+                        locale={getLangKey(location, data)}
+                        messages={i18nMessages[getLangKey(location, data)]}
+                    >
+                        <div>
+                            <Helmet
+                                title={i18nMessages[getLangKey(location, data)].title}
+                                link={[
+                                { rel: 'shortcut icon', type: 'image/svg', href: `${logo}` }
+                                ]}
+                            />
+                            <Navbar langs={getLangsMenu(location, data)} locale={getLangKey(location, data)}/>
+                            <div className="navbar-margin">{children}</div>
+                            <Footer locale={getLangKey(location, data)} />
+                        </div>
+                    </IntlProvider>
+                )
+            }}
+        </Location>
     )
 }
 
