@@ -6,8 +6,14 @@ exports.createPages = ({ actions, graphql }) => {
   const { createPage, createRedirect } = actions
 
   createRedirect({
-    fromPath: '/documentation',
-    toPath: '/fr/documentation',
+    fromPath: '/blog/*',
+    toPath: '/fr/blog/:splat',
+    isPermanent: true,
+  })
+
+  createRedirect({
+    fromPath: '/boa/*',
+    toPath: '/fr/boa/:splat',
     isPermanent: true,
   })
 
