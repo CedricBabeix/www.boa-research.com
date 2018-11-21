@@ -17,6 +17,36 @@ exports.createPages = ({ actions, graphql }) => {
     isPermanent: true,
   })
 
+  createRedirect({
+    fromPath: '/contact',
+    toPath: '/fr/contact',
+    isPermanent: true,
+  })
+
+  createRedirect({
+    fromPath: '/documentation/*',
+    toPath: '/fr/documentation/:splat',
+    isPermanent: true,
+  })
+
+  createRedirect({
+    fromPath: '/links',
+    toPath: '/fr/links',
+    isPermanent: true,
+  })
+
+  createRedirect({
+    fromPath: '/pricing',
+    toPath: '/fr/pricing',
+    isPermanent: true,
+  })
+
+  createRedirect({
+    fromPath: '/versions/*',
+    toPath: '/fr/versions/:splat',
+    isPermanent: true,
+  })
+
   return graphql(`
     {
       allMarkdownRemark(limit: 1000) {
