@@ -22,28 +22,21 @@ collections:
   - name: "pages"
     label: "Pages"
     files:
-      - file: "src/pages/presentation/index.md"
-        label: "Présentation"
-        name: "presentation"
-        fields:
-          - {label: "Template Key", name: "templateKey", widget: "hidden", default: "about-page"}
-          - {label: "Title", name: "title", widget: "string"}
-          - {label: "Body", name: "body", widget: "markdown"}
-      - file: "src/pages/characteristics/index.md"
-        label: "Caractéristiques"
+      - file: "src/pages/characteristics/index.fr.md"
+        label: "[FR] Caractéristiques"
         name: "characteristics"
         fields:
           - {label: "Template Key", name: "templateKey", widget: "hidden", default: "about-page"}
           - {label: "Title", name: "title", widget: "string"}
           - {label: "Body", name: "body", widget: "markdown"}
-      - file: "src/pages/about/index.md"
-        label: "About"
-        name: "about"
+      - file: "src/pages/characteristics/index.en.md"
+        label: "[EN] Characteristics"
+        name: "characteristics"
         fields:
           - {label: "Template Key", name: "templateKey", widget: "hidden", default: "about-page"}
           - {label: "Title", name: "title", widget: "string"}
           - {label: "Body", name: "body", widget: "markdown"}
-      - file: "src/pages/products/index.md"
+      - file: "src/pages/products/index.fr.md"
         label: "Products Page"
         name: "products"
         fields:
