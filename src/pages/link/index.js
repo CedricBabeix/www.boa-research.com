@@ -1,11 +1,12 @@
 import React from 'react'
 import Link from 'gatsby-link'
+import Layout from '../components/Layout'
 
 const LinkPage = () => (
-    <div>
+    <Layout>
         <h1>Link page</h1>
         <p>This is the link page</p>
-    </div>
+    </Layout>
 )
 
 export default LinkPage
