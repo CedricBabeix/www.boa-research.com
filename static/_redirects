@@ -1,0 +1,3 @@
+# Access Control
+
+/link/*      200!    Role=link,admin
