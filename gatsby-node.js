@@ -5,48 +5,6 @@ const { createFilePath } = require('gatsby-source-filesystem')
 exports.createPages = ({ actions, graphql }) => {
   const { createPage, createRedirect } = actions
 
-  createRedirect({
-    fromPath: '/blog/*',
-    toPath: '/fr/blog/:splat',
-    isPermanent: true,
-  })
-
-  createRedirect({
-    fromPath: '/boa/*',
-    toPath: '/fr/boa/:splat',
-    isPermanent: true,
-  })
-
-  createRedirect({
-    fromPath: '/contact',
-    toPath: '/fr/contact',
-    isPermanent: true,
-  })
-
-  createRedirect({
-    fromPath: '/documentation/*',
-    toPath: '/fr/documentation/:splat',
-    isPermanent: true,
-  })
-
-  createRedirect({
-    fromPath: '/links',
-    toPath: '/fr/links',
-    isPermanent: true,
-  })
-
-  createRedirect({
-    fromPath: '/pricing',
-    toPath: '/fr/pricing',
-    isPermanent: true,
-  })
-
-  createRedirect({
-    fromPath: '/versions/*',
-    toPath: '/fr/versions/:splat',
-    isPermanent: true,
-  })
-
   return graphql(`
     {
       allMarkdownRemark(limit: 1000) {
