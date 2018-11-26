@@ -1,8 +1,3 @@
-# Access Control
-
-/link/*                                         200!        Role=link,admin
-/link/*             /login                      401!
-
 # Former URLs
 
 /blog/*             /fr/blog/:splat             301
