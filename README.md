@@ -1,4 +1,8 @@
-# Gatsby + Netlify CMS Starter
+# Gatsby + Netlify CMS BoA website
+
+[![Netlify Status](https://api.netlify.com/api/v1/badges/a6dc8d97-908e-47c1-85fa-463f521a9256/deploy-status)](https://app.netlify.com/sites/www-boa-research-com/deploys)
+
+*************************
 
 **Note:** This starter uses the [Gatsby v2 Beta](https://www.gatsbyjs.org/blog/2018-06-16-announcing-gatsby-v2-beta-launch/).
 
