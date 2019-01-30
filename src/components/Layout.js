@@ -69,12 +69,10 @@ const TemplateWrapper = ({ children, data }) => {
                         messages={i18nMessages[getLangKey(location, data)]}
                     >
                         <div>
-                            <Helmet
-                                title={i18nMessages[getLangKey(location, data)].title}
-                                link={[
-                                { rel: 'shortcut icon', type: 'image/svg', href: `${logo}` }
-                                ]}
-                            />
+                            <Helmet>
+                                <title>{i18nMessages[getLangKey(location, data)].title}</title>
+                                <link rel="shortcut icon" type="image/svg" href="{$logo}" />
+                            </Helmet>
                             <Navbar langs={getLangsMenu(location, data)} locale={getLangKey(location, data)}/>
                             <div className="navbar-margin">{children}</div>
                             <Footer locale={getLangKey(location, data)} />
