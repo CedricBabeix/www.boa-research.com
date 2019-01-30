@@ -2,10 +2,12 @@ const languages = require('./src/data/languages');
 
 module.exports = {
   siteMetadata: {
+    siteUrl: 'https://www.boa-research.com',
     title: 'BoA',
     languages
   },
   plugins: [
+    'gatsby-plugin-sitemap',
     'gatsby-plugin-react-helmet',
     'gatsby-plugin-sass',
     {
