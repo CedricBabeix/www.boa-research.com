@@ -72,6 +72,7 @@ const TemplateWrapper = ({ children, data }) => {
                             <Helmet>
                                 <title>{i18nMessages[getLangKey(location, data)].title}</title>
                                 <link rel="shortcut icon" type="image/svg" href="{$logo}" />
+                                <meta name="google-site-verification" content="p5Hh3F-AlKnNlcwyg-c73FHT3uy3ECSh4fv1JNEpK8U" />
                             </Helmet>
                             <Navbar langs={getLangsMenu(location, data)} locale={getLangKey(location, data)}/>
                             <div className="navbar-margin">{children}</div>
