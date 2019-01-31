@@ -1,58 +1,52 @@
-# Gatsby + Netlify CMS BoA website
+# www.boa-research.com
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/a6dc8d97-908e-47c1-85fa-463f521a9256/deploy-status)](https://app.netlify.com/sites/www-boa-research-com/deploys)
+BoA Research website : [https://www.boa-research.com](https://boa-research.com)
 
-*************************
+Status : [![Netlify Status](https://api.netlify.com/api/v1/badges/a6dc8d97-908e-47c1-85fa-463f521a9256/deploy-status)](https://app.netlify.com/sites/www-boa-research-com/deploys)
 
-**Note:** This starter uses the [Gatsby v2 Beta](https://www.gatsbyjs.org/blog/2018-06-16-announcing-gatsby-v2-beta-launch/).
+## Getting Started
 
-This repo contains an example business website that is built with [Gatsby](https://www.gatsbyjs.org/), and [Netlify CMS](https://www.netlifycms.org): **[Demo Link](https://gatsby-netlify-cms.netlify.com/)**.
-
+This website uses the [Gatsby v2 Beta](https://www.gatsbyjs.org/blog/2018-06-16-announcing-gatsby-v2-beta-launch/) and the [Netlify CMS](https://www.netlifycms.org).
 It follows the [JAMstack architecture](https://jamstack.org) by using Git as a single source of truth, and [Netlify](https://www.netlify.com) for continuous deployment, and CDN distribution.
 
-## Prerequisites
+### Prerequisites
 
-- Node (I recommend using v8.2.0 or higher)
-- [Gatsby CLI](https://www.gatsbyjs.org/docs/)
+* [Node](https://nodejs.org) (v8.15.0 used in production)
+    * Installation guides :
+        * [Linux](https://treehouse.github.io/installation-guides/linux/node-linux.html)
+        * [Mac OS X](https://treehouse.github.io/installation-guides/mac/node-mac.html)
+        * [Windows](https://treehouse.github.io/installation-guides/windows/node-windows.html)
+* [Gatsby CLI](https://www.gatsbyjs.org/docs/) (prod. : v2.0.50)
+    * ```$ npm install --global gatsby-cli```
 
-## Getting Started (Recommended)
+### Installing
 
-Netlify CMS can run in any frontend web environment, but the quickest way to try it out is by running it on a pre-configured starter site with Netlify. The example here is the Kaldi coffee company template (adapted from [One Click Hugo CMS](https://github.com/netlify-templates/one-click-hugo-cms)). Use the button below to build and deploy your own copy of the repository:
-
-<a href="https://app.netlify.com/start/deploy?repository=https://github.com/AustinGreen/gatsby-starter-netlify-cms&amp;stack=cms"><img src="https://www.netlify.com/img/deploy/button.svg" alt="Deploy to Netlify"></a>
-
-After clicking that button, you’ll authenticate with GitHub and choose a repository name. Netlify will then automatically create a repository in your GitHub account with a copy of the files from the template. Next, it will build and deploy the new site on Netlify, bringing you to the site dashboard when the build is complete. Next, you’ll need to set up Netlify’s Identity service to authorize users to log in to the CMS.
-
-### Access Locally
+Clone the repository :
 ```
-$ git clone https://github.com/[GITHUB_USERNAME]/[REPO_NAME].git
-$ cd [REPO_NAME]
-$ yarn
-$ npm run develop
+$ git clone https://github.com/CedricBabeix/www.boa-research.com
+$ cd www.boa-research.com
+$ npm install
 ```
-To test the CMS locally, you'll need run a production build of the site:
+
+### Run localy
+
 ```
 $ npm run build
 $ npm run serve
 ```
+## Deployment
 
-## Getting Started (Without Netlify)
-```
-$ gatsby new [SITE_DIRECTORY_NAME] https://github.com/AustinGreen/gatsby-starter-netlify-cms/
-$ cd [SITE_DIRECTORY_NAME]
-$ npm run build
-$ npm run serve
-```
+Push changes to the ***master*** or ***beta*** branch, the site will be automaticaly built and published by Netlify. More details [here](https://www.netlify.com/blog/2016/09/29/a-step-by-step-guide-deploying-on-netlify/).
 
-### Setting up the CMS
-Follow the [Netlify CMS Quick Start Guide](https://www.netlifycms.org/docs/quick-start/#authentication) to set up authentication, and hosting.
+* Master URL : [https://www.boa-research.com](https://www.boa-research.com)
+* Beta URL : [https://beta--www-boa-research-com.netlify.com/](https://beta--www-boa-research-com.netlify.com/)
 
-## Debugging
-Windows users might encounter ```node-gyp``` errors when trying to npm install.
-To resolve, make sure that you have both Python 2.7 and the Visual C++ build environment installed.
-```
-npm config set python python2.7
-npm install --global --production windows-build-tools
-```
+## Versioning
 
-[Full details here](https://www.npmjs.com/package/node-gyp 'NPM node-gyp page')
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository]((https://github.com/CedricBabeix/www.boa-research.com/tags). 
+
+## Authors
+
+* **Cédric Babeix** - *Initial work* - [CedricBabeix](https://github.com/CedricBabeix)
+
+See also the list of [contributors](https://github.com/CedricBabeix/www.boa-research.com/graphs/contributors) who participated in this project.
