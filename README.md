@@ -7,7 +7,7 @@ Status : [![Netlify Status](https://api.netlify.com/api/v1/badges/a6dc8d97-908e-
 ## Getting Started
 
 This website uses the [Gatsby v2 Beta](https://www.gatsbyjs.org/blog/2018-06-16-announcing-gatsby-v2-beta-launch/) and the [Netlify CMS](https://www.netlifycms.org).
-It follows the [JAMstack architecture](https://jamstack.org) by using Git as a single source of truth, and [Netlify](https://www.netlify.com) for continuous deployment, and CDN distribution.
+It follows the [JAMstack architecture](https://jamstack.org) by using Git as a single source of truth and [Netlify](https://www.netlify.com) for continuous deployment, and CDN distribution.
 
 ### Prerequisites
 
@@ -43,7 +43,7 @@ Push changes to the ***master*** or ***beta*** branch, the site will be automati
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository]((https://github.com/CedricBabeix/www.boa-research.com/tags). 
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/CedricBabeix/www.boa-research.com/tags). 
 
 ## Authors
 
