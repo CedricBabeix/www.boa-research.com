@@ -2,7 +2,7 @@
 templateKey: legal-page
 title: Legal notice
 ---
-### Website publisher
+## Website publisher
 
 BOA RESEARCH, limited liability company (société à responsabilité limitée) with a share capital of €10,000.00<br>
 Registered office: 35 rue de l'École, 57550 Hargarten-aux-Mines, France<br>
@@ -11,22 +11,22 @@ SIRET: 434 367 082 00014<br>
 EU VAT number: FR57434367082<br>
 Contact: [support@boa-research.fr](mailto:support@boa-research.fr)
 
-### Publication director
+## Publication director
 
 Georges Babeix, manager (gérant)
 
-### Hosting provider
+## Hosting provider
 
 Netlify, Inc., 101 2nd Street, Suite 575, San Francisco, CA 94105, United States – [https://www.netlify.com](https://www.netlify.com)
 
-### Intellectual property
+## Intellectual property
 
 All content on this website (texts, images, logos, documents and software offered for download) is the property of BOA RESEARCH unless otherwise stated. Any reproduction without permission is prohibited.
 
-### Personal data
+## Personal data
 
 This website has no form and uses no audience measurement tool: it does not collect personal data. Like any hosting provider, Netlify, Inc. keeps technical connection logs (IP address, date, requested page), which are needed to operate and secure the service. For any question, you can write to [support@boa-research.fr](mailto:support@boa-research.fr). If you believe your rights have not been respected, you may lodge a complaint with the CNIL ([www.cnil.fr](https://www.cnil.fr)).
 
-### Cookies and trackers
+## Cookies and trackers
 
 This website does not set any cookie and uses no tracker.
