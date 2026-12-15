@@ -2,7 +2,7 @@
 
 BoA Research website : [https://www.boa-research.com](https://boa-research.com)
 
-Status : [![Netlify Status](https://api.netlify.com/api/v1/badges/a6dc8d97-908e-47c1-85fa-463f521a9256/deploy-status)](https://app.netlify.com/sites/www-boa-research-com/deploys)
+Status : [![Netlify Status](https://api.netlify.com/api/v1/badges/a6dc8d97-908e-47c1-85fa-463f521a9256/deploy-status)](https://app.netlify.com/projects/www-boa-research-com/deploys)
 
 ## Getting Started
 
@@ -23,7 +23,7 @@ It follows the [JAMstack architecture](https://jamstack.org) by using Git as a s
 
 Clone the repository :
 ```
-$ git clone https://github.com/CedricBabeix/www.boa-research.com
+$ git clone https://github.com/MostSignificantBytes/www.boa-research.com
 $ cd www.boa-research.com
 $ npm install
 ```
@@ -43,10 +43,10 @@ Push changes to the ***master*** or ***beta*** branch, the site will be automati
 
 ## Versioning
 
-We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/CedricBabeix/www.boa-research.com/tags). 
+We use [SemVer](http://semver.org/) for versioning. For the versions available, see the [tags on this repository](https://github.com/MostSignificantBytes/www.boa-research.com/tags). 
 
 ## Authors
 
 * **Cédric Babeix** - *Initial work* - [CedricBabeix](https://github.com/CedricBabeix)
 
-See also the list of [contributors](https://github.com/CedricBabeix/www.boa-research.com/graphs/contributors) who participated in this project.
+See also the list of [contributors](https://github.com/MostSignificantBytes/www.boa-research.com/graphs/contributors) who participated in this project.

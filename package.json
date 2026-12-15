@@ -5,7 +5,7 @@
   "author": "Cédric Babeix",
   "repository": {
     "type": "git",
-    "url": "git://github.com/CedricBabeix/boa-research-com.git"
+    "url": "https://github.com/MostSignificantBytes/www.boa-research.com.git"
   },
   "private": true,
   "dependencies": {
