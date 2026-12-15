@@ -1,5 +1,7 @@
 // Configuration Astro du site www.boa-research.com : site statique, français à la racine, anglais sous /en/.
 import { defineConfig } from 'astro/config'
+import { unified } from '@astrojs/markdown-remark'
+import { remarkExcerpt, remarkInternalLinks, remarkImagePaths } from './src/utils/remark.mjs'
 import { LANGUAGES, DEFAULT_LANGUAGE } from './src/utils/languages.mjs'
 
 export default defineConfig({
@@ -15,5 +17,15 @@ export default defineConfig({
         locales: LANGUAGES,
         defaultLocale: DEFAULT_LANGUAGE,
         routing: { prefixDefaultLocale: false },
+    },
+    markdown: {
+        // Rendu Markdown par remark/rehype (comme gatsby-transformer-remark) : pas de typographie automatique
+        // (guillemets, tirets), pas de coloration syntaxique.
+        processor: unified({
+            gfm: true,
+            smartypants: false,
+            remarkPlugins: [remarkExcerpt, remarkInternalLinks, remarkImagePaths],
+        }),
+        syntaxHighlight: false,
     },
 })
