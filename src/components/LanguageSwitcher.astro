@@ -17,7 +17,7 @@ const target = (lang) => {
 const others = LANGUAGES.filter((lang) => lang !== language)
 ---
 <div class="navbar-item has-dropdown is-hoverable">
-    <a class="navbar-item flag-link" href={path} aria-current="page" lang={language} hreflang={language}>
+    <a class="navbar-item flag-link" href={alternates?.[language] || path} aria-current={alternates?.[language] && alternates[language] !== path ? undefined : "page"} lang={language} hreflang={language}>
         <img src={FLAGS[language].src} width={Math.round((24 * FLAGS[language].width) / FLAGS[language].height)} height="24" alt={names[language]} />
     </a>
     <div class="navbar-dropdown">
