@@ -18,7 +18,7 @@ This is the previous version of BoA. Versions of this family are used on Power P
 
 This is the current version of BoA. Versions of this family are used on Intel based Macintosh. These versions work in OS X.
 
-Current version : [BoA 4.2](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Download BoA version 4.2")
+Current version : [BoA 4.2](/boa/releases/boa-4.2/20110722/Boa_uni_nd.zip "Download BoA version 4.2")
 
 Next version (actually in test) : [BoA 4.3](/boa/releases/boa-4.3/20110623/BoA_DEMO.zip "Download BoA version 4.3")
 

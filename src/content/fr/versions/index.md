@@ -19,7 +19,7 @@ Il s’agit de la précédente version du logiciel BoA. Les versions de cette fa
 
 Il s’agit de la version actuelle du logiciel BoA. Les versions de cette famille sont utilisables sur les Macintosh équipés de processeur Intel. Ces versions fonctionnent en OS X.
 
-Version courante : [BoA 4.2](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Télécharger BoA version 4.2")
+Version courante : [BoA 4.2](/boa/releases/boa-4.2/20110722/Boa_uni_nd.zip "Télécharger BoA version 4.2")
 
 Version en cours de test : [BoA 4.3](/boa/releases/boa-4.3/20110623/BoA_DEMO.zip "Télécharger BoA version 4.3")
 

@@ -33,6 +33,6 @@ Les versions démos sont totalement identiques aux versions complètes mais sans
 | Version démo | Version complète |
 | ------------ | ---------------- |
 | [Version démo light intel (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_i.zip "Version démo light intel (4.3)") | [Version intel (4.3)](/boa/releases/boa-4.3/20130214/Boa_i_nd.zip "Version intel (4.3)") |
-| [Version démo light ppc (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_ppc.zip "Version démo light ppc (4.3)") | [Version ppc (4.2)](/boa/releases/boa-4.2/20110722/BoA_ppc_nd.zip "Version ppc (4.2)") |
-| [Version démo light universelle (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO_light.zip "Version démo light universelle (4.2)") | [Version universelle (4.2)](/boa/releases/boa-4.2/20110722/BoA_uni_nd.zip "Version universelle (4.2)") |
+| [Version démo light ppc (4.3)](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_ppc.zip "Version démo light ppc (4.3)") | [Version ppc (4.2)](/boa/releases/boa-4.2/20110722/Boa_ppc_nd.zip "Version ppc (4.2)") |
+| [Version démo light universelle (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO_Light.zip "Version démo light universelle (4.2)") | [Version universelle (4.2)](/boa/releases/boa-4.2/20110722/Boa_uni_nd.zip "Version universelle (4.2)") |
 | [Version démo complète (4.2)](/boa/releases/boa-4.2/20110722/BoA_DEMO.zip "Version démo complète (4.2)") | |

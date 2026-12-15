@@ -14,5 +14,5 @@ Une mise à jour de BoA 4.3 est en ligne (14/02/2012).
 
 | Version complète | Version démo sans DXF/DWG |
 | ---------------- | ------------------------- |
-| [Version complète pour MacIntel](/boa/releases/boa-4.3/20130214/boa_i_nd.zip "Version complète pour MacIntel") | [Version démo pour MacIntel](/boa/releases/boa-4.3/20130214/boa_DEMO_light_i.zip "Version démo pour MacIntel") |
-| | [Version démo pour PPC](/boa/releases/boa-4.3/20130214/boa_DEMO_light_ppc.zip "Version démo pour PPC") |
+| [Version complète pour MacIntel](/boa/releases/boa-4.3/20130214/Boa_i_nd.zip "Version complète pour MacIntel") | [Version démo pour MacIntel](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_i.zip "Version démo pour MacIntel") |
+| | [Version démo pour PPC](/boa/releases/boa-4.3/20130214/BoA_DEMO_Light_ppc.zip "Version démo pour PPC") |
