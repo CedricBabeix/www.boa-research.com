@@ -6,7 +6,7 @@ dist/
 # Résultats des vérifications (Playwright, comparaison visuelle)
 test-results/
 playwright-report/
-tests/visual-output/
+rapport-visuel/
 # Poste de travail
 .env
 .env.*
